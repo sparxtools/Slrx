@@ -3,18 +3,18 @@ EMBED_CONFIG = {
     "description": "",   # Main Embed Description here 
     "color": 0xFF5733,   # Change embed color if you want (red)
     "fields": [
-        {"name": "test", "value": "test", "inline": False},    # Embed Field → Juste Modify → Just edit the empty places
-        {"name": "test", "value": "test", "inline": False},
-        {"name": "test","value": "test", "inline": False},    # Exemple → "name": "Title 1", "value": "Hello, here is my message", "inline": False
+        {"name": "fucked by sparx", "value": "nigga", "inline": False},    # Embed Field → Juste Modify → Just edit the empty places
+        {"name": "fuck", "value": "you", "inline": False},
+        {"name": "cum","value": "lol", "inline": False},    # Exemple → "name": "Title 1", "value": "Hello, here is my message", "inline": False
     ],
     "image": "",   # Embed Icon url here → https://image.jpg
     "footer": "",  # Embed Footer here 
 }
 
 SERVER_CONFIG = {
-    "new_name": "",  # New Server Name here 
+    "new_name": "sparx cooked you",  # New Server Name here 
     "new_icon": "",   # New Server Icon url here → https://image.jpg 
-    "new_description": "",  # New Server Description here 
+    "new_description": "this server was fucked by sparx fr",  # New Server Description here 
 }
 
 WEBHOOK_CONFIG = {
@@ -23,11 +23,11 @@ WEBHOOK_CONFIG = {
 
 
 AUTO_RAID_CONFIG = {
-    'num_channels': 15,  # Number of channels
+    'num_channels': 150,  # Number of channels
     'channel_type': 'text',  # text/voice
-    'channel_name': '',  # Channel name
-    'num_messages': 5,  # Number of message to spam
-    'message_content': '' # Spam Message
+    'channel_name': 'cooked by sparx',  # Channel name
+    'num_messages': 40,  # Number of message to spam
+    'message_content': 'fuck you' # Spam Message
 }
 
 NO_BAN_KICK_ID = {
